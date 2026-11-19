@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
-
+ 
 public class LightController : MonoBehaviour
 {
     [SerializeField] private Light targetLight;
