@@ -26,13 +26,14 @@
       "url": "https://packages.unity.com"
     },
     "com.meta.xr.sdk.interaction.ovr": {
-      "version": "file:com.meta.xr.sdk.interaction.ovr",
+      "version": "209.0.0",
       "depth": 0,
-      "source": "embedded",
+      "source": "registry",
       "dependencies": {
-        "com.meta.xr.sdk.interaction": "209.0.0",
-        "com.meta.xr.sdk.core": "209.0.0"
-      }
+        "com.meta.xr.sdk.core": "209.0.0",
+        "com.meta.xr.sdk.interaction": "209.0.0"
+      },
+      "url": "https://packages.unity.com"
     },
     "com.unity.ai.navigation": {
       "version": "2.0.14",
