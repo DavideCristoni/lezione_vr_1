@@ -6712,7 +6712,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: meta.xr.mrutilitykit::Meta.XR.MRUtilityKit.FindSpawnPositions
   SpawnOnStart: 1
-  SpawnObject: {fileID: 6350526845669629336, guid: df506d5a6c6db47b5bbc323cf66e1555, type: 3}
+  SpawnObject: {fileID: 2411442586714881988, guid: e1a47db9ea36b4e7b97d37d1ce0cb5b5, type: 3}
   SpawnAmount: 1
   MaxIterations: 150
   SpawnLocations: 3
@@ -17346,7 +17346,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: meta.xr.mrutilitykit::Meta.XR.MRUtilityKit.FindSpawnPositions
   SpawnOnStart: 1
-  SpawnObject: {fileID: 6350526845669629336, guid: df506d5a6c6db47b5bbc323cf66e1555, type: 3}
+  SpawnObject: {fileID: 2411442586714881988, guid: e1a47db9ea36b4e7b97d37d1ce0cb5b5, type: 3}
   SpawnAmount: 1
   MaxIterations: 150
   SpawnLocations: 3
@@ -21190,6 +21190,7 @@ Transform:
   m_Children:
   - {fileID: 1649354512}
   - {fileID: 940114940}
+  - {fileID: 1943643471}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1752905530
@@ -22833,6 +22834,56 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1940322162}
   m_CullTransparentMesh: 1
+--- !u!1 &1943643470
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1943643471}
+  - component: {fileID: 1943643472}
+  m_Layer: 0
+  m_Name: MR_PowerCellStation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1943643471
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1943643470}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.39817998, y: -0.14515, z: 1.46526}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1752905529}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1943643472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1943643470}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6aa166fc9d864e28b446b07d699635b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LabXR.Lesson5.L5_MRPowerCellStationController
+  tablePlacement: {fileID: 388481942}
+  floorFallback: {fileID: 1095390479}
+  stationPrefab: {fileID: 2411442586714881988, guid: e1a47db9ea36b4e7b97d37d1ce0cb5b5, type: 3}
+  repositionController: 1
+  alternateRepositionController: 2
+  repositionButton: 2
 --- !u!1 &1967601295
 GameObject:
   m_ObjectHideFlags: 0
